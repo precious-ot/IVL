@@ -2,9 +2,24 @@
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.heading {
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+}
+
+.heading2 {
+  font-family: "Playfair Display", serif;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+  background: #333333;
+  color:  #fff !important;
+  border-radius: 50%;
+ 
+  padding: 10px;
+  box-shadow: 5px 5px 15px rgba(230, 170, 170, 0.1) !important;
+  transition: background 0.2s, color 0.2s !important ;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -27,6 +42,8 @@
 .App-link {
   color: #61dafb;
 }
+
+
 
 @keyframes App-logo-spin {
   from {
