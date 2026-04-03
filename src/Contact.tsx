@@ -3,7 +3,7 @@ import CartDrawer from "./ShopComponent/CartDrawer";
 import Login from "./Components/Login";
 import Footer from "./Components/Footer";
 import { Link } from "react-router-dom";
-import { useStore } from "./ShopComponent/hooks/useStore";
+import { useStoreContext } from "./ShopComponent/context/StoreContext";
 import { motion, AnimatePresence } from "framer-motion";
 import Nav from "./Nav";
  
@@ -24,7 +24,7 @@ type contactError = {
 }
 
 export default function Contact() {
-    const { cart, wishlist, removeFromCart, subtotal, updateQuantity, clearCart } = useStore();
+    const { cart, wishlist, removeFromCart, subtotal, updateQuantity, clearCart } = useStoreContext();
       const [openCart, setOpenCart] = useState<boolean>(false);
       const [menu, setMenu] = useState<boolean>(false);
       const [login, setLogin] = useState<boolean>(false);

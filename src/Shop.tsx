@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useStore } from './ShopComponent/hooks/useStore';
+import { useStoreContext } from './ShopComponent/context/StoreContext';
 import ProductCard from './ShopComponent/productCard';
 import { products } from './data/product';
 import shopimg3 from './Assests/image/shopimg3.jpg';
@@ -57,7 +57,7 @@ export default function  Shop(){
       const toggleClose = () => {
           setMenu(false)
       }
-  const { cart, wishlist, addToCart, toggleWishlist, subtotal, removeFromCart, updateQuantity, clearCart } = useStore();
+  const { cart, wishlist, addToCart, toggleWishlist, subtotal, removeFromCart, updateQuantity, clearCart } = useStoreContext();
   const [pages, setPages] = useState({
     all: 1,
     top: 1,

@@ -19,13 +19,14 @@ import NewRelease from "./Components/newReleases";
 import Accordion from "./Components/FAQ";
 import Subscribe from "./Components/Subscribe";
 import Footer from "./Components/Footer";
-import { useStore } from "./ShopComponent/hooks/useStore";
+import { useStoreContext } from "./ShopComponent/context/StoreContext";
+import { Product } from "./ShopComponent/types/product";
 import CartDrawer from "./ShopComponent/CartDrawer";
 import Login from "./Components/Login";
 
 function App() {
   const [home, setHome] = useState<boolean>(true);
-  const { cart, wishlist, removeFromCart, subtotal, updateQuantity, clearCart } = useStore();
+  const { cart, wishlist, removeFromCart, subtotal, updateQuantity, clearCart } = useStoreContext();
   const [openCart, setOpenCart] = useState<boolean>(false);
   const [menu, setMenu] = useState<boolean>(false);
   const [login, setLogin] = useState<boolean>(false);
@@ -61,6 +62,8 @@ function App() {
     const toggleClose = () => {
         setMenu(false)
     }
+   
+
   return (
     <div className="App">
       {login && (

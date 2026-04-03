@@ -6,7 +6,7 @@ import Footer from "./Components/Footer";
 import { motion, AnimatePresence } from 'framer-motion';
 import Login from "./Components/Login";
 import Nav from './Nav';
-import { useStore } from "./ShopComponent/hooks/useStore";
+import { useStoreContext } from "./ShopComponent/context/StoreContext";
 import CartDrawer from './ShopComponent/CartDrawer';
 
 type contactProp = {
@@ -34,7 +34,7 @@ type contactError = {
 
 export default function Checkout() {
    const [menu, setMenu] = useState<boolean>(false);
-   const { cart, wishlist, clearCart, removeFromCart, shipping, updateQuantity, total, subtotal, discount} = useStore();
+   const { cart, wishlist, clearCart, removeFromCart, shipping, updateQuantity, total, subtotal, discount} = useStoreContext();
    const [login, setLogin] = useState<boolean>(false);
    const [isLoggedIn, setIsLoggedIn] = useState(() => localStorage.getItem("isLoggedIn") === "true");
   const [showAlert, setShowAlert] = useState<boolean>(false); 

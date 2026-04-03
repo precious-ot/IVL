@@ -3,13 +3,13 @@ import { useState, useEffect } from "react";
 import Login from "./Components/Login";
 import Footer from "./Components/Footer";
 import { Link } from "react-router-dom";
-import { useStore } from "./ShopComponent/hooks/useStore";
+import { useStoreContext } from "./ShopComponent/context/StoreContext";
 import { motion, AnimatePresence } from "framer-motion";
 import Nav from "./Nav";
 import aboutImg from "./Assests/image/about-us2.jpg";
 
 export default function About(){
-    const { cart, wishlist, removeFromCart, subtotal, updateQuantity, clearCart } = useStore();
+    const { cart, wishlist, removeFromCart, subtotal, updateQuantity, clearCart } = useStoreContext();
          const [openCart, setOpenCart] = useState<boolean>(false);
          const [menu, setMenu] = useState<boolean>(false);
          const [login, setLogin] = useState<boolean>(false);
@@ -113,7 +113,7 @@ export default function About(){
            <Link to="/checkout">checkout</Link></li>
          <li className="uppercase hover:bg-neutral-800 py-6 px-8 text-start border-b-1 border-neutral-800 font-medium text-sm flex place-items-center gap-3">
            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="currentColor" className="bi bi-telephone-fill" viewBox="0 0 16 16">
-             <path fill-rule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
+             <path fillRule="evenodd" d="M1.885.511a1.745 1.745 0 0 1 2.61.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z"/>
             </svg>
            <Link to="/contact">contact</Link></li>
      </ul>
@@ -205,7 +205,7 @@ export default function About(){
                 >
                   <div className="bg-gradient-to-br from-purple-100 to-purple-50 w-16 h-16 rounded-lg flex items-center justify-center mb-4">
                     <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#9333ea" className="bi bi-heart-fill" viewBox="0 0 16 16">
-                      <path fill-rule="evenodd" d="M1.735 3.626L8 1l6.265 2.626A2.5 2.5 0 0 1 14.5 5.5c0 4.5-6.5 8.5-6.5 8.5s-6.5-4-6.5-8.5a2.5 2.5 0 0 1 1.235-2.126z"/>
+                      <path fillRule="evenodd" d="M1.735 3.626L8 1l6.265 2.626A2.5 2.5 0 0 1 14.5 5.5c0 4.5-6.5 8.5-6.5 8.5s-6.5-4-6.5-8.5a2.5 2.5 0 0 1 1.235-2.126z"/>
                     </svg>
                   </div>
                   <h3 className="text-xl font-bold text-neutral-900 mb-3">Customer Centric</h3>
@@ -602,7 +602,7 @@ export default function About(){
                 >
                   <div className="bg-purple-500 w-14 h-14 rounded-lg flex items-center justify-center mb-4">
                     <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="white" className="bi bi-heart-fill" viewBox="0 0 16 16">
-                      <path fill-rule="evenodd" d="M1.735 3.626L8 1l6.265 2.626A2.5 2.5 0 0 1 14.5 5.5c0 4.5-6.5 8.5-6.5 8.5s-6.5-4-6.5-8.5a2.5 2.5 0 0 1 1.235-2.126z"/>
+                      <path fillRule="evenodd" d="M1.735 3.626L8 1l6.265 2.626A2.5 2.5 0 0 1 14.5 5.5c0 4.5-6.5 8.5-6.5 8.5s-6.5-4-6.5-8.5a2.5 2.5 0 0 1 1.235-2.126z"/>
                     </svg>
                   </div>
                   <h3 className="text-2xl font-bold text-neutral-900 mb-3">Charity Partnerships</h3>

@@ -9,6 +9,7 @@ import Checkout from './Checkout';
 import Contact from './Contact';
 import About from './About';
 import Wishlist from './Wishlist';
+import { StoreProvider } from './ShopComponent/context/StoreContext';
 
 const router = createBrowserRouter([
   {
@@ -42,7 +43,9 @@ const root = ReactDOM.createRoot(
 );
 root.render(
   <React.StrictMode>
-      <RouterProvider router={router} />
+      <StoreProvider>
+        <RouterProvider router={router} />
+      </StoreProvider>
   </React.StrictMode>
 );
 

@@ -46,8 +46,8 @@ export function TestM({name, describtion, image, title}: testimonialProp){
             <div>
 
             
-            <div className="flex place-items-center absolute bottom-0 pb-5 sm:pb-8 ps-5 left-0">
-                <img {...image} className="rounded-full w-10 h-10" />
+            <div className="flex place-items-center gap-2 absolute bottom-0 pb-5 sm:pb-8 ps-5 left-0">
+                <img {...image} alt="testimonial" className="rounded-full w-10 h-10" />
                 <p>{name}</p>
             </div>
             </div>

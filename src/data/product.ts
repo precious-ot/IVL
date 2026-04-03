@@ -1,4 +1,3 @@
-import React, { createContext } from 'react';
 import { Product } from '../ShopComponent/types/product';
 import top1 from '../Assests/image/top1.jpg'
 import top2 from '../Assests/image/top2.jpg'
@@ -28,7 +27,6 @@ import shoe2 from '../Assests/image/shoe2.jpg'
 import shoe3 from '../Assests/image/shoeplane6.jpg'
 import shoe4 from '../Assests/image/shoe4.jpg'
 import shoe5 from '../Assests/image/shoe5.jpg'
-import shoe7 from '../Assests/image/shoeplane7.jpg'
 import hoodie1 from '../Assests/image/hoodie1.jpg'
 import hoodie2 from '../Assests/image/hoodie2.jpg'
 import hoodie3 from '../Assests/image/hoodie3.jpg'

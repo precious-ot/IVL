@@ -1,4 +1,4 @@
-import { useStore } from "./ShopComponent/hooks/useStore";
+import { useStoreContext } from "./ShopComponent/context/StoreContext";
 import ProductCard from "./ShopComponent/productCard";
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
@@ -9,7 +9,7 @@ import Footer from "./Components/Footer";
 import Login from "./Components/Login";
 
 export default function Wishlist() {
-  const {cart, wishlist, addToCart, toggleWishlist, removeFromCart, updateQuantity, subtotal, clearCart, clearWishlist } = useStore();
+  const {cart, wishlist, addToCart, toggleWishlist, removeFromCart, updateQuantity, subtotal, clearCart, clearWishlist } = useStoreContext();
   const [openCart, setOpenCart] = useState<boolean>(false);
   const [menu, setMenu] = useState<boolean>(false);
   const [login, setLogin] = useState<boolean>(false);

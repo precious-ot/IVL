@@ -1,9 +1,10 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Product, CartItem } from '../types/product';
 
 export const useStore = () => {
     const [cart, setCart] = useState<CartItem[]>([]);
     const [wishlist, setWishlist] = useState<Product[]>([]);
+    const [isLoaded, setIsLoaded] = useState(false);
 
     useEffect(() => {
         const savedCart = localStorage.getItem('cart');
@@ -14,6 +15,7 @@ export const useStore = () => {
         if (savedWishlist) {
             setWishlist(JSON.parse(savedWishlist));
         }
+        setIsLoaded(true);
     }, []);
 
     const saveCart = (items: CartItem[]) => {
@@ -27,17 +29,19 @@ export const useStore = () => {
     };
 
     const addToCart = (product: Product) => {
-        const exists = cart.find((p) => p.id === product.id);
-        if (exists) {
-            
-            const updated = cart.map(p =>
+        setCart(prevCart => {
+            const exists = prevCart.find((p) => p.id === product.id);
+            let updated: CartItem[];
+            if (exists) {
+                updated = prevCart.map(p =>
                     p.id === product.id ? { ...p, quantity: p.quantity + 1 } : p
-                )
-                saveCart(updated);
-            
-        } else {
-            saveCart([...cart, { ...product, quantity: 1 }]);
-        }
+                );
+            } else {
+                updated = [...prevCart, { ...product, quantity: 1 }];
+            }
+            localStorage.setItem('cart', JSON.stringify(updated));
+            return updated;
+        });
     };
     const removeFromCart = (id: number) => saveCart(cart.filter((p) => p.id !== id));
 
@@ -62,5 +66,5 @@ export const useStore = () => {
     const clearCart = () => saveCart([]);
     const clearWishlist = () => saveWishlist([]);
 
-    return {cart, wishlist, addToCart, removeFromCart, toggleWishlist, updateQuantity, shipping, clearCart, clearWishlist, subtotal, discount, total};
+    return {cart, wishlist, addToCart, removeFromCart, toggleWishlist, updateQuantity, shipping, clearCart, clearWishlist, subtotal, discount, total, isLoaded};
 }

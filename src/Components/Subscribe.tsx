@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import performance2 from "../Assests/image/performance1.jpg"
 import performance1 from "../Assests/image/performance2.jpg"
-import { error } from "console";
 
 
 export default function Subscribe(){
@@ -27,7 +26,7 @@ export default function Subscribe(){
     return(
         <div className="relative grid sm:grid-cols-2 sm:max-w-2xl md:max-w-3xl  mx-auto place-items-center gap-5 bg-neutral-100 rounded-lg text-start">
            <div className="w-full">
-            <img src={performance2} className="w-full h-80 object-cover object-top rounded-t-lg sm:rounded-tr-none sm:rounded-s-lg"/>
+            <img src={performance2} alt="performance" className="w-full h-80 object-cover object-top rounded-t-lg sm:rounded-tr-none sm:rounded-s-lg"/>
            </div>
            <div className="px-4">
             <h1 className="text-neutral-900 text-4xl font-bold mb-3">Stay in touch</h1>
