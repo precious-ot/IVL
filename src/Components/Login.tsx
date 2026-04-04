@@ -91,6 +91,7 @@ export default function Login({handleLoginClose, setLogin, setIsLoggedIn, setAle
               <input
                 type="email"
                 name="email"
+                placeholder='Email'
                 id="email"
                 autoComplete="email"
                 value={formData.email}
@@ -105,6 +106,7 @@ export default function Login({handleLoginClose, setLogin, setIsLoggedIn, setAle
                 <input
                   type={showPassword ? "text" : "password"}
                   name="password"
+                  placeholder='password'
                   id="password"
                   autoComplete="current-password"
                   value={formData.password}
