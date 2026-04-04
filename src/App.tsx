@@ -20,7 +20,6 @@ import Accordion from "./Components/FAQ";
 import Subscribe from "./Components/Subscribe";
 import Footer from "./Components/Footer";
 import { useStoreContext } from "./ShopComponent/context/StoreContext";
-import { Product } from "./ShopComponent/types/product";
 import CartDrawer from "./ShopComponent/CartDrawer";
 import Login from "./Components/Login";
 
