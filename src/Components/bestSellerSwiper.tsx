@@ -43,7 +43,7 @@ export function BestSellers({product}: sellersProp){
             <img loading="lazy" 
             src={product.image}
             alt={product.name}
-             className="h-full w-full object-cover transition-transform duration-300 hover:scale-105"/>
+             className="h-full w-full object-cover rounded-t-lg transition-transform duration-300 hover:scale-105"/>
             <div className="absolute top-2 right-2 bg-red-600 text-white px-3 py-1 rounded-full text-xs font-bold">BEST</div>
          </div>
          <div className="py-4 px-4 bg-gradient-to-b from-neutral-800 to-neutral-900 rounded-b-lg">
@@ -88,9 +88,8 @@ export default function SellerSwiper(){
       whileInView={{opacity:1, y:0}}
       transition={{duration:0.6}}
       viewport={{once: true}}
-        className="relative py-8 sm:py-12">
-           <div className="mb-8">
-             <h2 className="heading2 text-2xl sm:text-4xl font-bold text-gray-900 mb-2">Best Sellers</h2>
+        className="relative ">
+           <div className="mb-8 mt-2">
              <div className="w-16 h-1 bg-gradient-to-r from-red-600 to-red-400 rounded-full"></div>
            </div>
            <Swiper
@@ -123,7 +122,7 @@ export default function SellerSwiper(){
                 }
               }}
               spaceBetween={16}
-              className="h-[349px] sm:h-[420px] w-auto px-2"
+              className="h-[400px] sm:h-[420px] w-auto px-2 "
               
         >
         {bestSellers.map((product) => (

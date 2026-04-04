@@ -43,6 +43,7 @@ export default function  Shop(){
           setIsLoggedIn(false);
           localStorage.removeItem("isLoggedIn");
           setShowAlert(true);
+          setMenu(false);
         };
 
    useEffect(() => {
@@ -353,10 +354,10 @@ export default function  Shop(){
               onClick={() => setFilter(!filter)}
               whileHover={{scale: 1.05}}
               whileTap={{scale: 0.95}}
-              className='flex gap-2 px-4 py-2 bg-gradient-to-r from-neutral-900 to-neutral-800 text-white rounded-lg font-semibold hover:from-neutral-800 hover:to-neutral-700 transition-all'>
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" className="bi bi-funnel" viewBox="0 0 16 16">
-                <path d="M1.5 1.5A.5.5 0 0 1 2 1h12a.5.5 0 0 1 0 1H2a.5.5 0 0 1-.5-.5%zM1 2.5v3a.5.5 0 0 1 .5.5h13a.5.5 0 0 1 .5-.5v-3a.5.5 0 0 1-1 0v2H2v-2a.5.5 0 0 1-1 0zm1 4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1H2.5a.5.5 0 0 1-.5-.5zm0 4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1H2.5a.5.5 0 0 1-.5-.5"/>
-              </svg>
+              className='flex gap-2 px-4 place-items-center py-2 bg-gradient-to-r from-neutral-900 to-neutral-800 text-white rounded-lg font-semibold hover:from-neutral-800 hover:to-neutral-700 transition-all'>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" className="bi bi-list-ul" viewBox="0 0 16 16">
+                    <path fill-rule="evenodd" d="M5 11.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5m-3 1a1 1 0 1 0 0-2 1 1 0 0 0 0 2m0 4a1 1 0 1 0 0-2 1 1 0 0 0 0 2m0 4a1 1 0 1 0 0-2 1 1 0 0 0 0 2"/>
+                    </svg>
               Filters
             </motion.button>
             <h1 className='text-2xl font-bold text-neutral-900'>

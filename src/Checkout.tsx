@@ -60,6 +60,7 @@ export default function Checkout() {
         setIsLoggedIn(false);
         localStorage.removeItem("isLoggedIn");
         setShowAlert(true);
+        setMenu(false);
       };
 
        const [formData, setFormData] = useState<contactProp>({

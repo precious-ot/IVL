@@ -52,6 +52,7 @@ export default function Contact() {
           setIsLoggedIn(false);
           localStorage.removeItem("isLoggedIn");
           setShowAlert(true);
+          setMenu(false);
         };
 
     const toggleOpen = () => {

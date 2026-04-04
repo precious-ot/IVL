@@ -52,6 +52,7 @@ function App() {
           setIsLoggedIn(false);
           localStorage.removeItem("isLoggedIn");
           setShowAlert(true);
+          setMenu(false);
         };
 
     const toggleOpen = () => {
@@ -285,7 +286,7 @@ function App() {
         viewport={{once: true}}
         className='px-6 md:px-10 lg:px-20 py-16 bg-gradient-to-r from-neutral-900 to-neutral-800'
       >
-        <div className='flex items-center justify-between mb-12'>
+        <div className='flex items-center justify-between'>
           <motion.div
             initial={{opacity: 0}}
             whileInView={{opacity: 1}}

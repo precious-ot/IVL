@@ -36,6 +36,7 @@ export default function Wishlist() {
           setIsLoggedIn(false);
           localStorage.removeItem("isLoggedIn");
           setShowAlert(true);
+          setMenu(false);
         };
   
       const toggleOpen = () => {
